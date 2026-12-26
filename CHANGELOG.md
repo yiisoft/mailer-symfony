@@ -3,6 +3,7 @@
 ## 4.0.2 under development
 
 - Chg #86: Replace Psalm with PHPStan (@vjik)
+- Enh #87: Add PHP 8.6 support (@vjik)
 
 ## 4.0.1 March 20, 2026
 
