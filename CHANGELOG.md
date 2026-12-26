@@ -1,5 +1,9 @@
 # Yii Mailer - Symfony Mailer Extension Change Log
 
+## 4.0.3 under development
+
+- no changes in this release.
+
 ## 4.0.2 December 26, 2026
 
 - Chg #86: Replace Psalm with PHPStan (@vjik)
