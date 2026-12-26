@@ -31,6 +31,8 @@ final class Mailer extends BaseMailer
     private ?SMimeEncrypter $encryptor = null;
 
     private DkimSigner|SMimeSigner|null $signer = null;
+
+    /** @var mixed[] */
     private array $dkimSignerOptions = [];
 
     private EmailFactory $emailFactory;
@@ -63,7 +65,7 @@ final class Mailer extends BaseMailer
      * Returns a new instance with the specified signer.
      *
      * @param DkimSigner|object|SMimeSigner $signer The signer instance.
-     * @param array $options The options for DKIM signer {@see DkimSigner}.
+     * @param mixed[] $options The options for DKIM signer {@see DkimSigner}.
      *
      * @throws RuntimeException If the signer is not an instance of {@see DkimSigner} or {@see SMimeSigner}.
      *
